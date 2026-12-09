@@ -3,7 +3,7 @@
 ## 2.0
 
 - Rewritten from scratch
-- Now on Fabric, Forge and NeoForge, from 1.16 all the way up to 26.3
+- Now on Fabric, Forge and NeoForge, from 1.16 all the way up to 26.4
 - The client doesn't create block entities for chests anymore, so no renderer and no ticker running for each chest
 - Copper chests are supported
 - Breaking cracks show up on chests again

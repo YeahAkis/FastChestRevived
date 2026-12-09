@@ -23,7 +23,8 @@ Every Minecraft line has its own branch, `master` is always the newest one.
 
 | Branch | Minecraft | Loaders |
 | --- | --- | --- |
-| `master` / `26-3` | 26.3 | Fabric, Forge, NeoForge |
+| `master` / `26-4` | 26.4 | Fabric, NeoForge |
+| `26-3` | 26.3 | Fabric, Forge, NeoForge |
 | `26-2` | 26.2 | Fabric, Forge, NeoForge |
 | `26-1` | 26.1 to 26.1.2 | Fabric, Forge, NeoForge |
 | `1-21-9` | 1.21.9 to 1.21.11 | Fabric, Forge, NeoForge |
